@@ -1,0 +1,6 @@
+[2024-03-30 12:15:22] 192.168.0.1 GET /index.html 200 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.1234.5678 Safari/537.36" (Browser: Chrome)
+[2024-03-30 12:18:45] 192.168.0.2 POST /login.php 401 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Firefox/100.0.1234.5678 Safari/537.36" (Browser: Firefox)
+[2024-03-30 12:20:10] 192.168.0.3 GET /dashboard.html 200 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Safari/100.0.1234.5678 Safari/537.36" (Browser: Safari)
+[2024-03-30 12:22:30] 192.168.0.4 GET /products.html 404 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Edge/100.0.1234.5678 Safari/537.36" (Browser: Edge)
+[2024-03-30 12:25:55] 192.168.0.5 POST /submit.php 200 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Opera/100.0.1234.5678 Safari/537.36" (Browser: Opera)
+[2024-03-30 12:28:12] 192.168.0.6 GET /about.html 200 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Vivaldi/100.0.1234.5678 Safari/537.36" (Browser: Vivaldi)
